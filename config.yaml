@@ -1,0 +1,9 @@
+symbols:
+  - XAUUSD
+  - EURUSD
+  - BTCUSD
+
+base_lot: 0.01
+
+take_profit_usd: 3
+stop_loss_usd: -4
